@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI 产品架构设计与 Review"
+  short_description: "面向 Agent、Copilot 与 AI-native 产品的系统级架构设计与生产 review"
+  default_prompt: "使用 $ai-product-architecture-review，从真实用户任务和当前实现出发，审查影响结果的 AI 机制与风险，给出最小可用链路、验证和必要的运行保护。"
+
+policy:
+  allow_implicit_invocation: true
